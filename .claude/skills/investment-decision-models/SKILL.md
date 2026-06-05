@@ -98,6 +98,10 @@ description: 查理·芒格、沃伦·巴菲特、段永平三人的认知与决
 - `references/duan-yongping.md` — 段永平：本分、平常心、生意模式、企业文化、Stop Doing List、利润之上的追求、慢就是快、买股票就是买公司。
 - `references/research-checklist.md` — 三人模型合成的"企业研究 / 投资决策"一页纸检查清单，研究每个标的时逐项打勾。
 
+## 实战案例
+
+- `examples/pinduoduo-PDD.md` — 拼多多（PDD Holdings）完整研究报告：8 步工作流 + 实时财报数据 + 一个示范性发现（追查"经营利润涨而净利跌"的反常，识别出会计噪音 vs 基本面）。研究新公司时可照此范式输出。
+
 ---
 
 ## 使用原则（重要）
